@@ -1,0 +1,26 @@
+[
+  {
+    "id": "claim-1",
+    "category": "safety",
+    "marketingClaim": "Low addiction risk when used for pain treatment.",
+    "publicHealthOutcome": "Long-term exposure contributed to dependence and misuse.",
+    "yearRange": "1996-2007",
+    "evidenceId": "ev-2"
+  },
+  {
+    "id": "claim-2",
+    "category": "efficacy",
+    "marketingClaim": "Extended-release formulation offers stable, long-lasting relief.",
+    "publicHealthOutcome": "Patients reported tolerance, dose escalation, and withdrawal cycles.",
+    "yearRange": "1996-2010",
+    "evidenceId": "ev-3"
+  },
+  {
+    "id": "claim-3",
+    "category": "quality-of-life",
+    "marketingClaim": "Improved daily functioning and quality of life.",
+    "publicHealthOutcome": "Families and communities experienced compounding social and economic harm.",
+    "yearRange": "1999-2017",
+    "evidenceId": "ev-5"
+  }
+]
