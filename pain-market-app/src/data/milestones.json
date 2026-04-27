@@ -1,0 +1,44 @@
+[
+  {
+    "year": "1990s",
+    "label": "Pain treatment paradigm",
+    "state": "overview",
+    "summary": "Pain becomes increasingly framed as measurable, urgent, and under-treated."
+  },
+  {
+    "year": 1996,
+    "label": "OxyContin approved",
+    "state": "birth",
+    "summary": "OxyContin is approved and launched as a long-acting opioid."
+  },
+  {
+    "year": 2001,
+    "label": "Sales surge",
+    "state": "marketing",
+    "summary": "Marketing expansion accelerates prescriptions and sales."
+  },
+  {
+    "year": 2007,
+    "label": "Legal scrutiny",
+    "state": "risk",
+    "summary": "Warnings, investigations, and legal scrutiny increase."
+  },
+  {
+    "year": 2010,
+    "label": "Reformulation",
+    "state": "human-cost",
+    "summary": "Abuse-deterrent reformulation occurs as the crisis evolves."
+  },
+  {
+    "year": 2017,
+    "label": "Record deaths",
+    "state": "human-cost",
+    "summary": "Opioid overdose deaths reach crisis levels."
+  },
+  {
+    "year": 2020,
+    "label": "Settlement",
+    "state": "evidence",
+    "summary": "Bankruptcy and settlements become part of the legal aftermath."
+  }
+]

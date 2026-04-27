@@ -1,0 +1,9 @@
+[
+  {"year": 1996, "salesUSD": 45, "prescriptions": 350, "overdoseDeaths": 8300, "legalSettlements": 0, "marketingSpend": 18, "note": "placeholder_replace_with_sourced_data"},
+  {"year": 1999, "salesUSD": 530, "prescriptions": 1200, "overdoseDeaths": 9800, "legalSettlements": 0, "marketingSpend": 72, "note": "placeholder_replace_with_sourced_data"},
+  {"year": 2001, "salesUSD": 1200, "prescriptions": 2600, "overdoseDeaths": 12000, "legalSettlements": 0, "marketingSpend": 118, "note": "placeholder_replace_with_sourced_data"},
+  {"year": 2007, "salesUSD": 2600, "prescriptions": 4100, "overdoseDeaths": 18000, "legalSettlements": 635, "marketingSpend": 142, "note": "placeholder_replace_with_sourced_data"},
+  {"year": 2010, "salesUSD": 3100, "prescriptions": 4500, "overdoseDeaths": 21000, "legalSettlements": 1200, "marketingSpend": 88, "note": "placeholder_replace_with_sourced_data"},
+  {"year": 2017, "salesUSD": 2100, "prescriptions": 2900, "overdoseDeaths": 47600, "legalSettlements": 4300, "marketingSpend": 25, "note": "placeholder_replace_with_sourced_data"},
+  {"year": 2020, "salesUSD": 1650, "prescriptions": 2100, "overdoseDeaths": 69000, "legalSettlements": 8500, "marketingSpend": 8, "note": "placeholder_replace_with_sourced_data"}
+]

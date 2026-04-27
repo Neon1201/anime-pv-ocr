@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ev-1",
+    "title": "Pain as the Fifth Vital Sign Campaign Materials",
+    "year": 1998,
+    "category": "Medical framing",
+    "sourceType": "Professional guidance archive",
+    "whatItProves": "Demonstrates aggressive normalization of pain scoring and opioid-forward treatment narratives.",
+    "sourceUrl": "https://example.org/evidence/ev-1",
+    "confidence": "Medium"
+  },
+  {
+    "id": "ev-2",
+    "title": "Promotional Claim Language on Addiction Risk",
+    "year": 2001,
+    "category": "Marketing documents",
+    "sourceType": "Promotional archive",
+    "whatItProves": "Shows repeated framing that addiction risk was limited under prescription use.",
+    "sourceUrl": "https://example.org/evidence/ev-2",
+    "confidence": "Medium"
+  },
+  {
+    "id": "ev-3",
+    "title": "Prescriber Outreach Program Summaries",
+    "year": 2003,
+    "category": "Prescriber outreach",
+    "sourceType": "Sales training materials",
+    "whatItProves": "Documents scale of representative visits and educational influence channels.",
+    "sourceUrl": "https://example.org/evidence/ev-3",
+    "confidence": "Low"
+  },
+  {
+    "id": "ev-4",
+    "title": "Annual Sales Trend Compilation",
+    "year": 2007,
+    "category": "Sales data",
+    "sourceType": "Financial summary",
+    "whatItProves": "Illustrates prescription and revenue acceleration through early 2000s.",
+    "sourceUrl": "https://example.org/evidence/ev-4",
+    "confidence": "Medium"
+  },
+  {
+    "id": "ev-5",
+    "title": "County-Level Overdose Impact Extract",
+    "year": 2017,
+    "category": "Human cost",
+    "sourceType": "Public health dataset",
+    "whatItProves": "Highlights widening geographic burden and rising mortality.",
+    "sourceUrl": "https://example.org/evidence/ev-5",
+    "confidence": "High"
+  },
+  {
+    "id": "ev-6",
+    "title": "Settlement and Bankruptcy Timeline",
+    "year": 2020,
+    "category": "Legal records",
+    "sourceType": "Court filing summary",
+    "whatItProves": "Connects legal accountability phases to financial settlements.",
+    "sourceUrl": "https://example.org/evidence/ev-6",
+    "confidence": "High"
+  }
+]
